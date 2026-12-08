@@ -1,0 +1,10 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\NDIS\Parameters]
+"DisableNDISWatchDog"=dword:00000001
+"DisableNaps"=dword:00000001
+"NoPauseOnSuspend"=dword:00000001
+"DebugLoggingMode"=dword:00000000
+"DisableWDIWatchdogForceBugcheck"=dword:00000001
+"DisableReenumerationTimeoutBugcheck"=dword:00000001
+"EnableNicAutoPowerSaverInSleepStudy"=dword:00000000

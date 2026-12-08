@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00 // DE3NAKE
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Processor\Power\PerfBoostMode]
+"Enable"=dword:00000002
